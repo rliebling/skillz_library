@@ -1,0 +1,196 @@
+name = "personal"
+
+[[upstream]]
+name = "ask-matt"
+source = "github:mattpocock/skills/skills/engineering/ask-matt@4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+tags = ["pocock"]
+
+[[upstream]]
+name = "code-review"
+source = "github:mattpocock/skills/skills/engineering/code-review@4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+tags = ["pocock"]
+
+[[upstream]]
+name = "codebase-design"
+source = "github:mattpocock/skills/skills/engineering/codebase-design@4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+tags = ["pocock"]
+
+[[upstream]]
+name = "diagnosing-bugs"
+source = "github:mattpocock/skills/skills/engineering/diagnosing-bugs@4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+tags = ["pocock"]
+
+[[upstream]]
+name = "domain-modeling"
+source = "github:mattpocock/skills/skills/engineering/domain-modeling@4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+tags = ["pocock"]
+
+[[upstream]]
+name = "grill-with-docs"
+source = "github:mattpocock/skills/skills/engineering/grill-with-docs@4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+tags = ["pocock"]
+
+[[upstream]]
+name = "implement"
+source = "github:mattpocock/skills/skills/engineering/implement@4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+tags = ["pocock"]
+
+[[upstream]]
+name = "implement-spec"
+source = "github:mattpocock/skills/skills/engineering/implement-spec@4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+tags = ["pocock"]
+
+[[upstream]]
+name = "improve-codebase-architecture"
+source = "github:mattpocock/skills/skills/engineering/improve-codebase-architecture@4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+tags = ["pocock"]
+
+[[upstream]]
+name = "pr"
+source = "github:mattpocock/skills/skills/engineering/pr@4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+tags = ["pocock"]
+
+[[upstream]]
+name = "prototype"
+source = "github:mattpocock/skills/skills/engineering/prototype@4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+tags = ["pocock"]
+
+[[upstream]]
+name = "research"
+source = "github:mattpocock/skills/skills/engineering/research@4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+tags = ["pocock"]
+
+[[upstream]]
+name = "retro"
+source = "github:mattpocock/skills/skills/engineering/retro@4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+tags = ["pocock"]
+
+[[upstream]]
+name = "setup-matt-pocock-skills"
+source = "github:mattpocock/skills/skills/engineering/setup-matt-pocock-skills@4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+tags = ["pocock"]
+
+[[upstream]]
+name = "tdd"
+source = "github:mattpocock/skills/skills/engineering/tdd@4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+tags = ["pocock"]
+
+[[upstream]]
+name = "to-spec"
+source = "github:mattpocock/skills/skills/engineering/to-spec@4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+tags = ["pocock"]
+
+[[upstream]]
+name = "to-tickets"
+source = "github:mattpocock/skills/skills/engineering/to-tickets@4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+tags = ["pocock"]
+
+[[upstream]]
+name = "triage"
+source = "github:mattpocock/skills/skills/engineering/triage@4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+tags = ["pocock"]
+
+[[upstream]]
+name = "wayfinder"
+source = "github:mattpocock/skills/skills/engineering/wayfinder@4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+tags = ["pocock"]
+
+[[upstream]]
+name = "wizard"
+source = "github:mattpocock/skills/skills/engineering/wizard@4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+tags = ["pocock"]
+
+[[upstream]]
+name = "chief-of-staff"
+source = "github:mattpocock/skills/skills/in-progress/chief-of-staff@4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+tags = ["pocock"]
+
+[[upstream]]
+name = "claude-handoff"
+source = "github:mattpocock/skills/skills/in-progress/claude-handoff@4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+tags = ["pocock"]
+
+[[upstream]]
+name = "loop-me"
+source = "github:mattpocock/skills/skills/in-progress/loop-me@4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+tags = ["pocock"]
+
+[[upstream]]
+name = "setup-ts-deep-modules"
+source = "github:mattpocock/skills/skills/in-progress/setup-ts-deep-modules@4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+tags = ["pocock"]
+
+[[upstream]]
+name = "software-factory"
+source = "github:mattpocock/skills/skills/in-progress/software-factory@4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+tags = ["pocock"]
+
+[[upstream]]
+name = "writing-beats"
+source = "github:mattpocock/skills/skills/in-progress/writing-beats@4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+tags = ["pocock"]
+
+[[upstream]]
+name = "writing-fragments"
+source = "github:mattpocock/skills/skills/in-progress/writing-fragments@4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+tags = ["pocock"]
+
+[[upstream]]
+name = "writing-shape"
+source = "github:mattpocock/skills/skills/in-progress/writing-shape@4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+tags = ["pocock"]
+
+[[upstream]]
+name = "git-guardrails-claude-code"
+source = "github:mattpocock/skills/skills/misc/git-guardrails-claude-code@4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+tags = ["pocock"]
+
+[[upstream]]
+name = "migrate-to-shoehorn"
+source = "github:mattpocock/skills/skills/misc/migrate-to-shoehorn@4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+tags = ["pocock"]
+
+[[upstream]]
+name = "scaffold-exercises"
+source = "github:mattpocock/skills/skills/misc/scaffold-exercises@4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+tags = ["pocock"]
+
+[[upstream]]
+name = "setup-pre-commit"
+source = "github:mattpocock/skills/skills/misc/setup-pre-commit@4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+tags = ["pocock"]
+
+[[upstream]]
+name = "grill-me"
+source = "github:mattpocock/skills/skills/productivity/grill-me@4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+tags = ["pocock"]
+
+[[upstream]]
+name = "grilling"
+source = "github:mattpocock/skills/skills/productivity/grilling@4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+tags = ["pocock"]
+
+[[upstream]]
+name = "handoff"
+source = "github:mattpocock/skills/skills/productivity/handoff@4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+tags = ["pocock"]
+
+[[upstream]]
+name = "teach"
+source = "github:mattpocock/skills/skills/productivity/teach@4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+tags = ["pocock"]
+
+[[upstream]]
+name = "to-questionnaire"
+source = "github:mattpocock/skills/skills/productivity/to-questionnaire@4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+tags = ["pocock"]
+
+[[upstream]]
+name = "wait-what"
+source = "github:mattpocock/skills/skills/productivity/wait-what@4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+tags = ["pocock"]
+
+[[upstream]]
+name = "writing-for-agents"
+source = "github:mattpocock/skills/skills/productivity/writing-for-agents@4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+tags = ["pocock"]
