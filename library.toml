@@ -198,3 +198,23 @@ tags = ["pocock"]
 [[upstream]]
 name = "taste-skill"
 source = "github:Leonxlnx/taste-skill/skills/taste-skill@f6b76575f949707b4e3c37cd86cb44b0b98643e8"
+
+[[upstream]]
+name = "ecto"
+source = "github:georgeguimaraes/elixir-agent-tools/plugins/elixir-dev/skills/ecto@ac3a5a1661a087158b39d5eb742b3c25fe3c7b44"
+
+[[upstream]]
+name = "elixir"
+source = "github:georgeguimaraes/elixir-agent-tools/plugins/elixir-dev/skills/elixir@ac3a5a1661a087158b39d5eb742b3c25fe3c7b44"
+
+[[upstream]]
+name = "oban"
+source = "github:georgeguimaraes/elixir-agent-tools/plugins/elixir-dev/skills/oban@ac3a5a1661a087158b39d5eb742b3c25fe3c7b44"
+
+[[upstream]]
+name = "otp"
+source = "github:georgeguimaraes/elixir-agent-tools/plugins/elixir-dev/skills/otp@ac3a5a1661a087158b39d5eb742b3c25fe3c7b44"
+
+[[upstream]]
+name = "phoenix"
+source = "github:georgeguimaraes/elixir-agent-tools/plugins/elixir-dev/skills/phoenix@ac3a5a1661a087158b39d5eb742b3c25fe3c7b44"
