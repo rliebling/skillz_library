@@ -218,3 +218,7 @@ source = "github:georgeguimaraes/elixir-agent-tools/plugins/elixir-dev/skills/ot
 [[upstream]]
 name = "phoenix"
 source = "github:georgeguimaraes/elixir-agent-tools/plugins/elixir-dev/skills/phoenix@ac3a5a1661a087158b39d5eb742b3c25fe3c7b44"
+
+[[upstream]]
+name = "skillz"
+source = "cmd:skillz skill install --dir {dir}"
