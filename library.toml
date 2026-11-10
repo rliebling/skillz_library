@@ -194,3 +194,7 @@ tags = ["pocock"]
 name = "writing-for-agents"
 source = "github:mattpocock/skills/skills/productivity/writing-for-agents@4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
 tags = ["pocock"]
+
+[[upstream]]
+name = "taste-skill"
+source = "github:Leonxlnx/taste-skill/skills/taste-skill@f6b76575f949707b4e3c37cd86cb44b0b98643e8"
