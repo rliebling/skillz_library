@@ -246,3 +246,33 @@ tags = [
     "tools",
     "rex",
 ]
+
+[[upstream]]
+name = "beautiful-article"
+source = "github:ConardLi/garden-skills/skills/beautiful-article@08150e750bdc8c8dc452fb43c8ef5221b71c4308"
+tags = ["frontend"]
+
+[[upstream]]
+name = "gpt-image-2"
+source = "github:ConardLi/garden-skills/skills/gpt-image-2@08150e750bdc8c8dc452fb43c8ef5221b71c4308"
+tags = ["frontend"]
+
+[[upstream]]
+name = "kb-retriever"
+source = "github:ConardLi/garden-skills/skills/kb-retriever@08150e750bdc8c8dc452fb43c8ef5221b71c4308"
+tags = ["frontend"]
+
+[[upstream]]
+name = "motion-showreel"
+source = "github:ConardLi/garden-skills/skills/motion-showreel@08150e750bdc8c8dc452fb43c8ef5221b71c4308"
+tags = ["frontend"]
+
+[[upstream]]
+name = "web-design-engineer"
+source = "github:ConardLi/garden-skills/skills/web-design-engineer@08150e750bdc8c8dc452fb43c8ef5221b71c4308"
+tags = ["frontend"]
+
+[[upstream]]
+name = "web-video-presentation"
+source = "github:ConardLi/garden-skills/skills/web-video-presentation@08150e750bdc8c8dc452fb43c8ef5221b71c4308"
+tags = ["frontend"]
