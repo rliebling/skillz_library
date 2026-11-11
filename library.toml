@@ -226,14 +226,23 @@ source = "cmd:skillz skill install --dir {dir}"
 [[upstream]]
 name = "rex"
 source = "cmd:rex skill setup --agent opencode"
-tags = ["tools", "rex"]
+tags = [
+    "tools",
+    "rex",
+]
 
 [[upstream]]
 name = "rexpad"
 source = "cmd:rexpad skill install --dir {dir}"
-tags = ["tools", "rex"]
+tags = [
+    "tools",
+    "rex",
+]
 
 [[upstream]]
 name = "rex-canvas"
 source = "cmd:rex-canvas skill install --dir {dir}"
-tags = ["tools", "rex"]
+tags = [
+    "tools",
+    "rex",
+]
