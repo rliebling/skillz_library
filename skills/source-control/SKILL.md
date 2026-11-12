@@ -1,44 +1,51 @@
 ---
 name: source-control
 description: >-
-  Choose and use the repo's source control tool. If the repo has a .jj/
-  directory, use jj (jujutsu) and never use git directly. Use when inspecting
-  history, diffs, or status, or when committing, bookmarking, pushing, or
-  otherwise touching source control, including any git or jj command.
+  Choose and use the repo's source control tool. Auto-detects jj (jujutsu)
+  vs git via a .jj/ directory. Use when inspecting history, diffs, or status,
+  or when committing, bookmarking, pushing, or otherwise touching source
+  control, including any git or jj command.
 ---
 
 # Source control
 
-If the repo has a `.jj/` directory, then use jj (jujutsu) and never use git directly.
+## Detect git vs jj
 
-Walk from the working directory up to the filesystem root. A `.jj` directory at any level means the repo is a Jujutsu repo, even when `.git` is also present (colocated repos). Do not run `git`, `git status`, `git log`, `git show`, `git diff`, or any other `git` subcommand there. `jj git fetch` and `jj git push` are jj commands; raw `git` is not.
+Walk from the working directory up to the filesystem root:
 
-If there is no `.jj` directory, use git.
+- A `.jj` directory at any level → **jj repo**. Use jj; never run raw `git`
+  (including `git status`, `git log`, `git show`, `git diff`). Colocated
+  `.git` does not change this. `jj git fetch` / `jj git push` are jj commands.
+- No `.jj` directory → **git repo**. Use git.
 
-## Read history without a shell pipeline
+If this is a jj repo, read [`jujutsu.md`](jujutsu.md) before any jj work.
+Do not load jj guidance in a pure git repo.
 
-Do not assemble `jj` with `&&`, `;`, `echo`, or `| head`. Those combinations are what get held for approval. Run one of these, with no extra shell syntax:
+## Git
 
-```bash
-~/.agents/skills/source-control/scripts/jj-read log [N]
-~/.agents/skills/source-control/scripts/jj-read show REV [-- paths]
-~/.agents/skills/source-control/scripts/jj-read diff REV [-- paths]
-~/.agents/skills/source-control/scripts/jj-read stat REV [-- paths]
-```
+### Before editing
 
-`jj-read` is read-only: it passes `--ignore-working-copy`, turns off the pager, and truncates output itself (`JJ_READ_MAX`, default 20000 bytes). It refuses to run outside a `.jj` repo.
+Run `git status` (and `git diff` if dirty).
 
-This is a script, not a jj alias. An alias cannot cap output or replace the `echo` / `head` glue, and the agent must not edit `~/.config/jj/config.toml` to add one. Existing aliases such as `log-5` are for the user; do not depend on them.
+- Clean tree → proceed.
+- Dirty, and the changes clearly belong with this task → proceed on that
+  worktree state.
+- Dirty with unrelated changes, or relatedness is ambiguous → **stop and ask**.
+  Git cannot cheaply peel work onto a new commit the way jj can.
 
-## Working copy
+### Committing
 
-These stay single `jj` commands, also with no pipes or `echo` banners:
+Do **not** commit, push, amend, rebase, or rewrite history unless the user
+asked.
 
-- `jj status`
-- `jj diff` and `jj diff --stat` for the working copy
-- `jj commit -m "..." path...` when the user asked to commit
-- `jj describe`, `jj new`, `jj bookmark`, `jj git fetch`, `jj git push` when the user asked for that operation
+When the user asks to commit, follow the repo's commit rules if present
+(e.g. `AGENTS.md`). Otherwise use Conventional Commits. For ticket work,
+put the ticket id at the end of the subject in parentheses, e.g.
+`feat: add login throttle (z-abc)`.
 
-`jj status` and a working-copy `jj diff` snapshot the working copy. History inspection does not; use `jj-read` for that.
+## jj
 
-Do not commit, push, or rewrite history unless the user asked.
+All jj procedure lives in [`jujutsu.md`](jujutsu.md) (day-to-day) and
+[`jujutsu-advanced.md`](jujutsu-advanced.md) (non-trivial ops). In jj repos,
+finishing work includes leaving a new empty change on `@` — that is not the
+same as git's "commit only when asked."
