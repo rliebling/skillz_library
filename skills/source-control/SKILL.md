@@ -2,12 +2,18 @@
 name: source-control
 description: >-
   Choose and use the repo's source control tool. Auto-detects jj (jujutsu)
-  vs git via a .jj/ directory. Use when inspecting history, diffs, or status,
-  or when committing, bookmarking, pushing, or otherwise touching source
-  control, including any git or jj command.
+  vs git via a .jj/ directory. Use at the start of work (working-copy check,
+  jj describe) and when inspecting history, diffs, or status, or when
+  committing, bookmarking, pushing, or otherwise touching source control,
+  including any git or jj command. Paired with pre-change-protocol.
+depends: [pre-change-protocol]
 ---
 
 # Source control
+
+Paired with `pre-change-protocol`: that skill should run before the first
+file edit; this skill owns git vs jj detection, start-of-work working-copy
+rules, and finish-of-work (`jj new` / git commit policy).
 
 ## Detect git vs jj
 
