@@ -197,7 +197,8 @@ tags = ["pocock"]
 
 [[upstream]]
 name = "taste-skill"
-source = "github:Leonxlnx/taste-skill/skills/taste-skill@f6b76575f949707b4e3c37cd86cb44b0b98643e8"
+source = "github:Leonxlnx/taste-skill/skills/taste-skill@a206bbf75a9d80554c0de17c1198ee2fbbc555aa"
+tags = ["old_leon_lin"]
 
 [[upstream]]
 name = "ecto"
@@ -281,3 +282,76 @@ tags = ["frontend"]
 name = "web-video-presentation"
 source = "github:ConardLi/garden-skills/skills/web-video-presentation@08150e750bdc8c8dc452fb43c8ef5221b71c4308"
 tags = ["frontend"]
+
+[[upstream]]
+name = "brandkit"
+source = "github:Leonxlnx/taste-skill/skills/brandkit@a206bbf75a9d80554c0de17c1198ee2fbbc555aa"
+tags = ["old_leon_lin"]
+
+[[upstream]]
+name = "brutalist-skill"
+source = "github:Leonxlnx/taste-skill/skills/brutalist-skill@a206bbf75a9d80554c0de17c1198ee2fbbc555aa"
+tags = ["old_leon_lin"]
+
+[[upstream]]
+name = "gpt-tasteskill"
+source = "github:Leonxlnx/taste-skill/skills/gpt-tasteskill@a206bbf75a9d80554c0de17c1198ee2fbbc555aa"
+tags = ["old_leon_lin"]
+
+[[upstream]]
+name = "image-to-code-skill"
+source = "github:Leonxlnx/taste-skill/skills/image-to-code-skill@a206bbf75a9d80554c0de17c1198ee2fbbc555aa"
+tags = ["old_leon_lin"]
+
+[[upstream]]
+name = "imagegen-frontend-mobile"
+source = "github:Leonxlnx/taste-skill/skills/imagegen-frontend-mobile@a206bbf75a9d80554c0de17c1198ee2fbbc555aa"
+tags = ["old_leon_lin"]
+
+[[upstream]]
+name = "imagegen-frontend-web"
+source = "github:Leonxlnx/taste-skill/skills/imagegen-frontend-web@a206bbf75a9d80554c0de17c1198ee2fbbc555aa"
+tags = ["old_leon_lin"]
+
+[[upstream]]
+name = "minimalist-skill"
+source = "github:Leonxlnx/taste-skill/skills/minimalist-skill@a206bbf75a9d80554c0de17c1198ee2fbbc555aa"
+tags = ["old_leon_lin"]
+
+[[upstream]]
+name = "output-skill"
+source = "github:Leonxlnx/taste-skill/skills/output-skill@a206bbf75a9d80554c0de17c1198ee2fbbc555aa"
+tags = ["old_leon_lin"]
+
+[[upstream]]
+name = "redesign-skill"
+source = "github:Leonxlnx/taste-skill/skills/redesign-skill@a206bbf75a9d80554c0de17c1198ee2fbbc555aa"
+tags = ["old_leon_lin"]
+
+[[upstream]]
+name = "soft-skill"
+source = "github:Leonxlnx/taste-skill/skills/soft-skill@a206bbf75a9d80554c0de17c1198ee2fbbc555aa"
+tags = ["old_leon_lin"]
+
+[[upstream]]
+name = "stitch-skill"
+source = "github:Leonxlnx/taste-skill/skills/stitch-skill@a206bbf75a9d80554c0de17c1198ee2fbbc555aa"
+tags = ["old_leon_lin"]
+
+[[upstream]]
+name = "taste-skill-v1"
+source = "github:Leonxlnx/taste-skill/skills/taste-skill-v1@a206bbf75a9d80554c0de17c1198ee2fbbc555aa"
+tags = ["old_leon_lin"]
+
+[[upstream]]
+name = "taste-skill-v2-experimental"
+source = "github:Leonxlnx/taste-skill/skills/taste-skill-v2-experimental@a206bbf75a9d80554c0de17c1198ee2fbbc555aa"
+tags = ["old_leon_lin"]
+
+[[upstream]]
+name = "taste-skill-new"
+source = "github:Leonxlnx/taste-skill/skills/taste-skill@f6b76575f949707b4e3c37cd86cb44b0b98643e8"
+tags = [
+    "leon_lin",
+    "frontend",
+]
