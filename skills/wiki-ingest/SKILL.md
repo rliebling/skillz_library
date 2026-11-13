@@ -1,6 +1,8 @@
 ---
+
 name: wiki-ingest
 description: Use when adding a new source to a wiki — a paper, article, URL, file, transcript, or any document. One ingest may touch 10-15 wiki pages.
+tags: ["wiki"]
 ---
 
 # Wiki Ingest

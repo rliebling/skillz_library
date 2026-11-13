@@ -1,6 +1,8 @@
 ---
+
 name: wiki-init
 description: Use when bootstrapping a new personal wiki for any knowledge domain — research, codebase documentation, reading notes, competitive analysis, or any long-term knowledge accumulation project.
+tags: ["wiki"]
 ---
 
 # Wiki Init

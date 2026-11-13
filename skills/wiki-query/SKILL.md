@@ -1,6 +1,8 @@
 ---
+
 name: wiki-query
 description: Use when asking a question against a personal wiki built with wiki-init and wiki-ingest. Do not answer from general knowledge — always read the wiki pages first.
+tags: ["wiki"]
 ---
 
 # Wiki Query

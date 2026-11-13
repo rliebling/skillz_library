@@ -1,6 +1,8 @@
 ---
+
 name: wiki-research
 description: Use when the user wants to investigate a question about the current codebase and document findings in the wiki. The codebase is the source — explore it interactively, discuss findings, then write wiki pages grounded in specific files and functions.
+tags: ["wiki"]
 ---
 
 # Wiki Research

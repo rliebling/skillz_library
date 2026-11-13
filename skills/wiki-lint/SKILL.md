@@ -1,6 +1,8 @@
 ---
+
 name: wiki-lint
 description: Use when auditing a wiki for health issues — contradictions between pages, orphan pages, broken cross-references, stale claims, missing pages, or coverage gaps. Run after every 5-10 ingests.
+tags: ["wiki"]
 ---
 
 # Wiki Lint
