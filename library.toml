@@ -239,7 +239,7 @@ tags = [
 
 [[upstream]]
 name = "rexpad"
-source = "cmd:rexpad skill install --dir {dir}"
+source = "cmd:rexpad skill install --dir {skills_dir}"
 tags = [
     "tools",
     "rex",
@@ -247,7 +247,7 @@ tags = [
 
 [[upstream]]
 name = "rex-canvas"
-source = "cmd:rex-canvas skill install --dir {dir}|version: echo 0.1-echo"
+source = "cmd:rex-canvas skill install --dir {skills_dir}|version: echo 0.1-echo"
 tags = [
     "tools",
     "rex",
