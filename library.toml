@@ -1,4 +1,5 @@
-name = "personal"
+version = 1
+contribution = "direct"
 
 [[upstream]]
 name = "ask-matt"
@@ -354,4 +355,40 @@ source = "github:Leonxlnx/taste-skill/skills/taste-skill@f6b76575f949707b4e3c37c
 tags = [
     "leon_lin",
     "frontend",
+]
+
+[[upstream]]
+name = "diagram-design"
+source = "github:cathrynlavery/diagram-design/skills/diagram-design@795eec47fd376e5dda0b9e056a49520060cd2f13"
+
+[[upstream]]
+name = "chrome-extensions"
+source = "github:googlechrome/modern-web-guidance/skills/chrome-extensions@2b4aa13a72dd47cd135b06ce5abfccd92e19b24f"
+tags = [
+    "frontend",
+    "web",
+]
+
+[[upstream]]
+name = "modern-web-guidance"
+source = "github:googlechrome/modern-web-guidance/skills/modern-web-guidance@2b4aa13a72dd47cd135b06ce5abfccd92e19b24f"
+tags = [
+    "frontend",
+    "web",
+]
+
+[[upstream]]
+name = "deep-research"
+source = "github:google-gemini/demolab/skills/deep-research@6a5e364114af46a31afd64f833a41e3d83271da6"
+tags = [
+    "frontend",
+    "web",
+]
+
+[[upstream]]
+name = "gemini-frontend-design"
+source = "github:google-gemini/demolab/skills/gemini-frontend-design@6a5e364114af46a31afd64f833a41e3d83271da6"
+tags = [
+    "frontend",
+    "web",
 ]
