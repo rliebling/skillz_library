@@ -48,8 +48,7 @@ before edits, when to `jj new`).
 ## During work
 
 - **Git:** leave the tree uncommitted unless the user asked to commit.
-- **jj:** refine `jj describe` as intent shifts (keep it why-first; see
-  [`jujutsu.md`](jujutsu.md) and **Commit / change descriptions** below).
+- **jj:** refine `jj describe` as intent shifts; see [`jujutsu.md`](jujutsu.md).
 
 ## Commit / change descriptions
 
