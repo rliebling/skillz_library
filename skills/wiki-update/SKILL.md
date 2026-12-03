@@ -15,6 +15,15 @@ Find `SCHEMA.md` (search from cwd upward, or `~/wikis/`). If not found, tell the
 
 ## Process
 
+### Locate wiki notes (Obsidian first)
+
+When finding which wiki page covers a topic, or searching vault Markdown:
+
+1. **MUST** use `obsidian search query="<term>"` and/or `obsidian outline file="<note>"` first.
+2. Do **not** start with `rg` / `rtk rg` for vault content search — that overrides the global ripgrep-first habit for this repo.
+3. Use `rg -n` only if Obsidian CLI fails, is unavailable, or you already know the file and need an exact line number outside what outline provides.
+
+
 ### 1. Identify what to update
 
 The user may provide:
@@ -37,7 +46,7 @@ Ask for confirmation before writing each page. Do not batch-apply changes withou
 
 ### 3. Check for downstream effects
 
-After identifying the primary pages to update, grep for `[[slug]]` references to those pages across all of `wiki/pages/`. For each page that links to an updated page:
+After identifying the primary pages to update, find inbound `[[slug]]` references with `obsidian search` first (fallback `rg` only if needed) across `wiki/pages/`. For each page that links to an updated page:
 
 - Does the update change anything that page asserts?
 - If yes: flag it explicitly — "[[other-page]] may also need updating based on this change"

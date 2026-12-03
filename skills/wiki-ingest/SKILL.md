@@ -17,6 +17,15 @@ Read `SCHEMA.md` to learn: wiki root path, page frontmatter format, cross-refere
 
 ## Process
 
+### Locate wiki notes (Obsidian first)
+
+When finding which wiki page covers a topic, or searching vault Markdown:
+
+1. **MUST** use `obsidian search query="<term>"` and/or `obsidian outline file="<note>"` first.
+2. Do **not** start with `rg` / `rtk rg` for vault content search — that overrides the global ripgrep-first habit for this repo.
+3. Use `rg -n` only if Obsidian CLI fails, is unavailable, or you already know the file and need an exact line number outside what outline provides.
+
+
 ### 1. Accept the source
 
 The source can be:
