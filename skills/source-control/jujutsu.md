@@ -47,7 +47,7 @@ Before editing, run `jj status` and inspect `@`.
 | No diff, no description | `jj describe -m "…"`, then edit |
 | No diff, stale description | Reuse `@`; `jj describe -m "…"` with the new intent; then edit |
 | Diff clearly belongs with this task | Stay on `@`; refine `jj describe` if needed; then edit |
-| Diff clearly unrelated | `jj new`, then `jj describe -m "…"`, then edit |
+| Diff clearly unrelated | `jj new` to start with an empty commit, then `jj describe -m "…"`, then edit |
 | Relatedness ambiguous | Stop and ask |
 
 Describe **before** starting edits when you open a new change (or re-describe
@@ -69,11 +69,14 @@ an empty `@`).
 When the implementation for this change is finished:
 
 1. Final `jj describe` if the message no longer matches what landed.
-2. `jj new` so the finished work stays on its change and `@` becomes a
-   fresh empty commit.
+2. `jj commit` so the finished work stays on its change and `@` becomes
+   the commit after the work you just completed.  `@` may be empty or have
+   other changes excluded by a path-limited commit that belong in
+   a separate commit (or commits). Use path-limited commits to create
+   distinct logical commits.
 
 Do **not** wait for the user to ask to "commit." In jj, the working-copy
-change is already a commit; `jj new` closes the unit of work.
+change is already a commit; `jj commit` closes the unit of work.
 
 Do not push or create a PR unless the user asked. When they do, follow
 bookmark positioning in [`jujutsu-advanced.md`](jujutsu-advanced.md).
